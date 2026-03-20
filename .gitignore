@@ -1,0 +1,20 @@
+# Entornos virtuales de Python
+entorno_bot/
+venv/
+env/
+
+# Carpetas de compilación de PyInstaller
+build/
+dist/
+*.spec
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos del sistema operativo (Mac)
+.DS_Store
+
+# Archivos de entorno y secretos (NUNCA SUBIR EL TOKEN)
+.env
